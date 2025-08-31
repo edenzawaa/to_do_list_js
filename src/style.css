@@ -1,0 +1,102 @@
+#app {
+    font-family: Avenir, Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-align: center;
+    color: #2c3e50;
+    margin-top: 60px;
+}
+
+#new-todo-input {
+    width: 270px;
+    max-width: 250px;   
+    padding: 10px;
+    font-size: 16px;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    margin-right: 10px;
+}
+#todo-list{
+    width: 360px;
+    margin: 0 auto;
+}
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+    border-radius: 10px;
+    transition: ease-in-out 0.3s;
+}
+button:hover {
+    background-color: #9c9f9e;
+    transition: ease-in-out 0.3s;
+    color: white;
+}
+button:active {
+    transform: scale(0.95);
+    transition: ease-in-out 0.1s;
+}
+li {
+    width: 70%; /* Match parent width */
+    box-sizing: border-box; /* Include padding in width */
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    white-space: normal;
+    font-size: large;
+    list-style-type: none;
+    text-decoration: none;
+    height: 100%;
+}
+#todos{
+    display: flex;
+    flex-direction: column; /* Ensure vertical stacking */
+    max-width: 400px;
+    justify-content: center;
+    margin: 10px auto;
+    padding: 5px;
+    /* background-color: antiquewhite; */
+
+    overflow-wrap: break-word; /* Helps with long text */
+}
+h1 {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+}
+.todo-item {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    background-color: #f0f0f0;
+    border-radius: 10px;
+    margin: 3px auto;
+    gap: 5px;
+    text-align: left;
+    padding: 5px 0px;
+    height: 100%;
+  }
+
+.delete-button {
+    background-color: #ff4d4d;
+    color: rgb(255, 255, 255);
+    border-radius: 20px;
+    width: 10%; /* Match parent width */
+    box-sizing: border-box; /* Include padding in width */
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    margin: 0 10px;
+    display: flex;
+    justify-content: center;
+    cursor: pointer;
+}
+input[type="checkbox"]:checked {
+    accent-color: #ff4d4d; /* Modern way to style checkbox color in supported browsers */
+}
+input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    margin: 0 10px;
+    cursor: pointer;
+    border-radius: 50px; /* Adjust this value for more or less rounding */
+}

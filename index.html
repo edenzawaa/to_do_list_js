@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="src/style.css"/>
+    <title>Vite App</title>
+  </head>
+  <body>
+    <div id="app">
+      <h1>To-Do List</h1>
+      <div id="todo-list">
+        <div id="input-container">
+          <input type="text" id="new-todo-input" placeholder="Add a new task..." />
+          <button id="add-todo-button" onclick="insertTodo()">Add</button>
+        </div>
+        <ul id="todos">
+          <!-- To-Do items will be added here dynamically -->
+           <li>No tasks yet!</li>
+        </ul>
+      </div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
